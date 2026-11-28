@@ -10,3 +10,13 @@ desenvolva um programa que permita:
 ● Calcular o percentual de vendas que atingiram a meta.
 """
 
+vendas = [54.90,75.66,89.45,34.75,45.63,60.70,15.46,25.00]
+
+print("Vendas cadastrada:",vendas)
+
+for valor in vendas:
+    if valor >= 60.00:
+        print(f"Vendas acima da meta: R${valor:.2f}")
+    else:
+        print(f"Venda abaixo da meta: R${valor:.2f}")
+
