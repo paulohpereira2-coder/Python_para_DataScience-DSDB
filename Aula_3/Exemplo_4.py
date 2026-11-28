@@ -1,5 +1,6 @@
 '''
 Características dos tipos de estrutura de dados
+1 - Listas (List) - Exemplo 4: Principais métodos de listas
 Ex1: Ciando um lista
 '''
 
