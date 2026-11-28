@@ -1,3 +1,5 @@
+
+
 quantidade = int(input("Quantas máquinas deseja analisar? "))
 soma = 0
 alertas = 0
