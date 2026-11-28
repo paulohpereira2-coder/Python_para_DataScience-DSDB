@@ -9,7 +9,9 @@ for i in range(quantidade):
         input(f"Temperatura da máquina {i + 1}: ")
     )
 
-soma += temperatura
+    soma += temperatura
+
+print
 
 if temperatura > 80:
     alertas += 1

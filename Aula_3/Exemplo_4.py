@@ -19,3 +19,16 @@ print(f"Resultado: {vendas}")
 
 vendas[3]=720.00
 print(vendas)
+
+vendas.insert(3,875)
+print(vendas)
+
+vendas.remove(875) #remove - função para remover o valor da lista
+vendas.pop(2) #pop função remove pelo indice o elemento da lista
+print(vendas)
+
+vendas.sort()
+print(vendas)
+
+vendas.reverse()
+print(vendas)
