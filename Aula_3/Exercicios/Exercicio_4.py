@@ -27,8 +27,8 @@ print(categorias)
 indice = int(input("Informe o índice da categoria (0 a 4): "))
 
 # ● Verificar se o índice informado é válido.
+# ● Exibir a categoria selecionada.
 if 0 <= indice < len(categorias):
     print(f"Categoria selecionada: {categorias[indice]}")
 else:
     print("Índice inválido. Por favor, informe um índice entre 0 e 4.") 
-# ● Exibir a categoria selecionada.
