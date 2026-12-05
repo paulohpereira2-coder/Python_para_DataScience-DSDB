@@ -21,12 +21,24 @@ dados = df.groupby("produto", as_index=False)["faturamento_rs"].sum()
 
 fig = px.bar(
     dados,
-    x="faturamento_rs",
-    y="produto",
+    x="produto",
+    y="faturamento_rs",
     color = "produto",
     title="Faturamento total por produto",
     text_auto=True
 )
+
+#Alterando o tamanho da fonte do gráfico
+fig.update_layout(
+    title_font_size=26,
+    xaxis_title_font_size=20,
+    yaxis_title_font_size=20,
+    xaxis_tickfont_size=16,
+    yaxis_tickfont_size=16,
+    legend_font_size=26,
+    legend_title_font_size=26
+)
+
 fig.show()
 
 '''
@@ -85,3 +97,35 @@ fig_4 = px.bar(
     text_auto=True
 )
 fig_4.show()
+
+'''
+Plotly Express - Gráfico de setores - px.pie
+Objetivo: identificar a participação percentual de cada 
+produto no faturamento da empresa.
+'''
+
+# dados = df.groupby("produto", as_index=False)["faturamento_rs"].sum()
+
+fig_5 = px.pie(
+    dados,
+    names="produto",
+    values="faturamento_rs",
+    title="Participação no faturamento"
+)
+
+fig_5.show()
+
+'''
+Plotly Express - Gráfico de rosca - Donut Chart
+É uma variação do gráfico de setores, muito utilizada em dashboards 
+empresariais.
+'''
+fig_6 = px.pie(
+    dados_1,
+    names="produto",
+    values="unidades_vendidas",
+    hole=0.5,
+    title="Distribuição de unidades vendidas"
+)
+
+fig_6.show()
